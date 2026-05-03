@@ -1,0 +1,5 @@
+C:/Users/nayak/loww/.utmp/RelWithDebInfo/3y3j274z/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/nayak/loww/.utmp/RelWithDebInfo/3y3j274z/arm64-v8a/CMakeFiles/rebuild_cache.dir
+C:/Users/nayak/loww/.utmp/RelWithDebInfo/3y3j274z/arm64-v8a/GameActivity/CMakeFiles/game.dir
+C:/Users/nayak/loww/.utmp/RelWithDebInfo/3y3j274z/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+C:/Users/nayak/loww/.utmp/RelWithDebInfo/3y3j274z/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
